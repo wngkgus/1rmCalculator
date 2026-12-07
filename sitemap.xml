@@ -1,9 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://1rmcalculator.kr/</loc></url>
-  <url><loc>https://1rmcalculator.kr/weight-training</loc></url>
-  <url><loc>https://1rmcalculator.kr/about</loc></url>
-  <url><loc>https://1rmcalculator.kr/privacy</loc></url>
-  <url><loc>https://1rmcalculator.kr/terms</loc></url>
-  <url><loc>https://1rmcalculator.kr/contact</loc></url>
+  <url><loc>https://1rmcalculator.kr/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://1rmcalculator.kr/guide</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://1rmcalculator.kr/guide-1rm-formulas</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://1rmcalculator.kr/guide-1rm-test</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://1rmcalculator.kr/guide-percentage-training</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://1rmcalculator.kr/guide-rpe-rir</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://1rmcalculator.kr/guide-bench-press</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://1rmcalculator.kr/guide-squat</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://1rmcalculator.kr/guide-deadlift</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://1rmcalculator.kr/guide-overhead-press</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://1rmcalculator.kr/guide-progressive-overload</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://1rmcalculator.kr/guide-plateau</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://1rmcalculator.kr/guide-beginner-routine</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://1rmcalculator.kr/guide-training-log</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://1rmcalculator.kr/guide-warmup-sets</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://1rmcalculator.kr/weight-training</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://1rmcalculator.kr/about</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://1rmcalculator.kr/privacy</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://1rmcalculator.kr/terms</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://1rmcalculator.kr/contact</loc><lastmod>2026-12-07</lastmod></url>
 </urlset>

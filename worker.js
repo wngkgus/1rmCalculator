@@ -1,11 +1,8 @@
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    const legacyPaths = new Set([
-      "/1rm.html", "/bench-press-1rm.html", "/squat-1rm.html",
-      "/deadlift-1rm.html", "/shoulder-press-1rm.html",
-      "/overhead-press-1rm.html", "/strength-level.html", "/rpe.html",
-    ]);
+    const legacy = ["1rm","bench-press-1rm","squat-1rm","deadlift-1rm","shoulder-press-1rm","overhead-press-1rm","strength-level","rpe","bmi","calorie","macro","diet","running"];
+    const legacyPaths = new Set(legacy.flatMap(p => ["/" + p, "/" + p + ".html"]));
 
     if (legacyPaths.has(url.pathname)) {
       url.hostname = "1rmcalculator.kr";

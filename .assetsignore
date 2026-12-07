@@ -6,3 +6,4 @@ wrangler.jsonc
 .github/
 README*
 DEPLOY_CHECKLIST.txt
+tools/
